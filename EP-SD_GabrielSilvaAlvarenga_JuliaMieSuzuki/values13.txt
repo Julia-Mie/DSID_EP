@@ -1,0 +1,6 @@
+Ferro Fe
+Cobre Cu
+Aluminio Al
+Ouro Au
+Prata Ag
+Platina Pt

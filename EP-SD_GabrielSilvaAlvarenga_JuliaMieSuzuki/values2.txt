@@ -1,0 +1,4 @@
+ach2147 SistemasDistribuidos
+ach2016 InteligenciaArtificial
+ach2005 BancoDeDados2
+ach2043 IntroducaoATeoriaDaComputacao

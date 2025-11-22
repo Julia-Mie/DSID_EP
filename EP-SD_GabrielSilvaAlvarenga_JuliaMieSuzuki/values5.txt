@@ -1,0 +1,7 @@
+caderno_10X1 R$20,00
+lapis R$1,50
+caneta R$2,00
+lapiseira_05 R$5,00
+caneta_hidrografica R$7,50
+lapis_de_cor_12cores R$6,90
+lapis_de_cor_24cores R$10,00
